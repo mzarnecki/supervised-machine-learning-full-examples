@@ -5,5 +5,8 @@ pillow
 tensorflow
 keras
 scikit-learn
-imgaug
 seaborn
+nltk
+torch
+torchvision
+textblob
