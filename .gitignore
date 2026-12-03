@@ -12,3 +12,4 @@ ml_project.ipynb
 numeric_regression.pickle
 model/mlruns
 data/MNIST
+model/mlflow.db
